@@ -17,3 +17,5 @@ Nutzer können
  - sich die Metriken zu Ceph, Kubernetes, Nodes, Container, MySQL, RabbitMQ und OpenStack ansehen 
 
 [Host Networking](https://github.com/verteilte-systeme-projekt/OurSky/wiki/Host-Networking)
+
+![](https://www.scaleuptech.com/de/wp-content/uploads/2016/06/OpenStack_Infrastruktur_Aufbau.png)
