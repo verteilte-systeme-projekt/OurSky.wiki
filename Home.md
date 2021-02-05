@@ -10,9 +10,9 @@ OpenStack wird mit Monitoring ausgestattet:
 - **Prometheus**: bietet eine Zeitreihendatenbank und eine starke Abfragesprache zur Überwachung verschiedener Komponenten von OpenStack 
 - **Grafana**: bietet Standard-Dashboards für die mit Prometheus erfassten Metriken
 
-Nutzer können dann
- - VMs starten
+Nutzer können
+ - sich in OpenStack registrieren, anmelden und abmelden.
  - virtuelle Netzwerke nutzen
- - VMs von „außen“ erreichen
+ - VMs erstellen und benutzen
 
 [Host Networking](https://github.com/verteilte-systeme-projekt/OurSky/wiki/Host-Networking)
