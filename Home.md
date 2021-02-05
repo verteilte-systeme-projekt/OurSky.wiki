@@ -21,5 +21,5 @@ Nutzer können
 ![](https://www.scaleuptech.com/de/wp-content/uploads/2016/06/OpenStack_Infrastruktur_Aufbau.png)
 (Bildquelle: https://www.scaleuptech.com/de/wp-content/uploads/2016/06/OpenStack_Infrastruktur_Aufbau.png)
 
-![](https://wiki.openstack.org/wiki/File:Docker-under-the-hood.png)
-(Bildquelle: https://wiki.openstack.org/wiki/File:Docker-under-the-hood.png)
+![](https://wiki.openstack.org/w/images/6/6c/Docker-under-the-hood.png)
+(Bildquelle: https://wiki.openstack.org/w/images/6/6c/Docker-under-the-hood.png)
