@@ -6,7 +6,7 @@ Für die Cloudplattform, auf dem Nutzer Applikationen hosten können, haben wir 
 Für das Bereitstellen des Betriebes von einer OpenStack-Cloud haben wir **kolla-ansible** benutzt.
 Als Untersystem für OpenStack wurde **Docker** installiert.
 
-OpenStack wird mit Monitoring ausgestattet:
+OpenStack wird mit Monitoring (für die Server und OpenStack Container) ausgestattet:
 - **Prometheus**: bietet eine Zeitreihendatenbank und eine starke Abfragesprache zur Überwachung verschiedener Komponenten von OpenStack 
 - **Grafana**: bietet Standard-Dashboards für die mit Prometheus erfassten Metriken
 
