@@ -1,3 +1,18 @@
-Welcome to the OurSky wiki!
+Willkommen zu unserem OurSky wiki!
+
+Ziel dieses Projekts ist es ein **Cloud Computing System mit integrierten Selbstheilungskonzepten** zu entwickeln.
+
+Für die Cloudplattform, auf dem Nutzer Applikationen hosten können, haben wir **OpenStack** verwendet.
+Für das Bereitstellen des Betriebes von einer OpenStack-Cloud haben wir **kolla-ansible** benutzt.
+Als Untersystem für OpenStack wurde **Docker** installiert.
+
+OpenStack wird mit Monitoring ausgestattet:
+- **Prometheus**: bietet eine Zeitreihendatenbank und eine starke Abfragesprache zur Überwachung verschiedener Komponenten von OpenStack 
+- **Grafana**: bietet Standard-Dashboards für die mit Prometheus erfassten Metriken
+
+Nutzer können dann
+ - VMs starten
+ - virtuelle Netzwerke nutzen
+ - VMs von „außen“ erreichen
 
 [Host Networking](https://github.com/verteilte-systeme-projekt/OurSky/wiki/Host-Networking)
