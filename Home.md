@@ -14,5 +14,6 @@ Nutzer können
  - sich in OpenStack registrieren, anmelden und abmelden.
  - virtuelle Netzwerke nutzen
  - VMs erstellen und benutzen
+ - sich die Metriken zu Ceph, Kubernetes, Nodes, Container, MySQL, RabbitMQ und OpenStack ansehen 
 
 [Host Networking](https://github.com/verteilte-systeme-projekt/OurSky/wiki/Host-Networking)
