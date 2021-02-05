@@ -23,3 +23,6 @@ Nutzer können
 
 ![](https://wiki.openstack.org/w/images/6/6c/Docker-under-the-hood.png)
 (Bildquelle: https://wiki.openstack.org/w/images/6/6c/Docker-under-the-hood.png)
+
+![](https://grafana.com/static/img/grafana/redesign-dashboard_home.png)
+(Bildquelle: https://grafana.com/static/img/grafana/redesign-dashboard_home.png)
