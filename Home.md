@@ -4,17 +4,17 @@ Ziel dieses Projekts ist es ein **Cloud Computing System mit integrierten Selbst
 
 Für die Cloudplattform, auf dem Nutzer Applikationen hosten können, haben wir **OpenStack** verwendet.
 Für das Bereitstellen des Betriebes von einer OpenStack-Cloud haben wir **kolla-ansible** benutzt.
-Als Untersystem für OpenStack wurde **Docker** installiert.
+Als Untersystem für OpenStack wird **Docker** verwendet.
 
 OpenStack wird mit Monitoring (für die Server und OpenStack Container) ausgestattet:
-- **Prometheus**: bietet eine Zeitreihendatenbank und eine starke Abfragesprache zur Überwachung verschiedener Komponenten von OpenStack 
-- **Grafana**: bietet Standard-Dashboards für die mit Prometheus erfassten Metriken
+- **Prometheus**: bietet eine TimeSeries-Datenbank und eine starke Abfragesprache zur Überwachung verschiedener Komponenten von OpenStack 
+- **Grafana**: bietet Standard-Dashboards für die mit Prometheus erfassten Metriken sowie Funktionalitäten, um Alarme zu konfigurieren und zu versenden
 
 Nutzer können
  - sich in OpenStack registrieren, anmelden und abmelden.
  - virtuelle Netzwerke nutzen
  - VMs erstellen und benutzen
- - sich die Metriken zu Ceph, Kubernetes, Nodes, Container, MySQL, RabbitMQ und OpenStack ansehen 
+ - sich die Metriken zu Ceph, Kubernetes, Nodes, Container, MariaDB, RabbitMQ und OpenStack ansehen 
 
 [Host Networking](https://github.com/verteilte-systeme-projekt/OurSky/wiki/Host-Networking)
 
