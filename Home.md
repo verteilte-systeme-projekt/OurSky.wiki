@@ -1,4 +1,4 @@
-Willkommen zu unserem OurSky wiki!
+Willkommen zu unserem OurSky Wiki!
 
 Ziel dieses Projekts ist es ein **Cloud Computing System mit integrierten Selbstheilungskonzepten** zu entwickeln.
 
@@ -16,7 +16,11 @@ Nutzer können
  - VMs erstellen und benutzen
  - sich die Metriken zu Ceph, Kubernetes, Nodes, Container, MariaDB, RabbitMQ und OpenStack ansehen 
 
-[Host Networking](https://github.com/verteilte-systeme-projekt/OurSky/wiki/Host-Networking)
+## Wichtige Seiten
+
+### Installation
+### Konfiguration
+### [Host Networking](https://github.com/verteilte-systeme-projekt/OurSky/wiki/Host-Networking)
 
 **OpenStack**<br/>
 ![](https://github.com/verteilte-systeme-projekt/OurSky/raw/master/media/OpenStack_Infrastruktur_Aufbau.png)<br/>
