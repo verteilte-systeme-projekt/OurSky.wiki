@@ -1,0 +1,11 @@
+**OpenStack**<br/>
+![](https://github.com/verteilte-systeme-projekt/OurSky/raw/master/media/OpenStack_Infrastruktur_Aufbau.png)<br/>
+(Bildquelle: https://www.scaleuptech.com/de/wp-content/uploads/2016/06/OpenStack_Infrastruktur_Aufbau.png)
+
+**Docker**<br/>
+![](https://github.com/verteilte-systeme-projekt/OurSky/raw/master/media/Docker-under-the-hood.png)<br/>
+(Bildquelle: https://wiki.openstack.org/w/images/6/6c/Docker-under-the-hood.png)
+
+**Grafana**<br/>
+![](https://github.com/verteilte-systeme-projekt/OurSky/raw/master/media/redesign-dashboard_home.png)<br/>
+(Bildquelle: https://grafana.com/static/img/grafana/redesign-dashboard_home.png)
