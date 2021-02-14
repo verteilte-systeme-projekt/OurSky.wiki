@@ -1,3 +1,12 @@
+## Empfohlener Aufbau der Nodes
+
+| Host                        | Funktion   | Notizen           | Probleme                              |
+|-----------------------------|------------|-------------------|---------------------------------------|
+| `wally135.cit.tu-berlin.de` | CONTROL    |                   | OK                                    |
+| `wally139.cit.tu-berlin.de` | MONITORING |                   | OK                                    |
+| `wally141.cit.tu-berlin.de` | COMPUTE1   |                   | OK                                    |
+| `wally142.cit.tu-berlin.de` | COMPUTE2   |                   | OK                                    |
+
 **OpenStack**<br/>
 ![](https://github.com/verteilte-systeme-projekt/OurSky/raw/master/media/OpenStack_Infrastruktur_Aufbau.png)<br/>
 (Bildquelle: https://www.scaleuptech.com/de/wp-content/uploads/2016/06/OpenStack_Infrastruktur_Aufbau.png)
