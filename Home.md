@@ -19,6 +19,6 @@ Nutzer können
 ## Wichtige Seiten
 
 ### [Architektur](Architektur)
-### Konfiguration
-### Installation
-### [Host Networking](https://github.com/verteilte-systeme-projekt/OurSky/wiki/Host-Networking)
+### [Konfiguration](Konfiguration)
+### [Installation](Installation)
+### [Host Networking](Host-Networking)
