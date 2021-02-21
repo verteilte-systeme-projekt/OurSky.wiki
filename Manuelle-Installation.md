@@ -1,5 +1,5 @@
-[Ubuntu]
-1. Wenn nicht bereits vorhanden, installiere Python:
+[Ubuntu]<br/>
+1. Wenn nicht bereits vorhanden, installiere Python:<br/>
     sudo apt install python3
 2. Die benötigten Packages installieren:
     apt install -y python3-venv python3-dev libffi-dev gcc libssl-dev
