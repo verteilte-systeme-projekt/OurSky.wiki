@@ -6,3 +6,4 @@
 ![](https://github.com/verteilte-systeme-projekt/OurSky/blob/master/media/Schritt2.png)
 3. Führe die install.sh Datei aus.
     **<p>sudo ./install.sh</p>**
+![](https://github.com/verteilte-systeme-projekt/OurSky/blob/master/media/Schritt3.png)
