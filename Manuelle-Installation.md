@@ -14,4 +14,11 @@
 7. Installiere die folgenden Vorraussetzungen (genau diese Versionen, da es mit anderen Versionen potenziell nicht funktioniert (wir sprechen aus Erfahrung)):<br/>
     `pip install kolla-ansible==9.0.0.0rc3 ansible<2.10 ansible_runner==1.4.7`<br/>
 8. Kopiere die Verzeichnisse "defaults" und "tasks" ins _Pfad/zum/Verzeichnis/des/Environments/share/kolla-ansible/ansible/roles/kibana/_<br/>
-    `cp -v -r ./Setup/kibana-patches/ $kolla_ansible_kibana_path`
+    `cp -v -r Pfad/zum/Projekt/OurSky/Setup/kibana-patches/ Pfad/zum/Verzeichnis/des/Environments/share/kolla-ansible/ansible/roles/kibana/`<br/>
+9. **Host Bootstrap**<br/>
+Bootstrappe dein Host-Rechner. Ansible fragt zunächst nach deinem sudo (zukünftiges)-Passwort.<br/>
+    `ansible-playbook -i Pfad/zum/Projekt/OurSky/Setup/inventory/multinode Pfad/zum/Projekt/OurSky/Setup/bootstrap_host.yml -K`<br/>
+10. **Pre-Bootstrap**<br/>
+Pre-Bootstrappe deine OpenStack Nodes:
+    `ansible-playbook -i Pfad/zum/Projekt/OurSky/Setup/inventory/multinode Pfad/zum/Projekt/OurSky/Setup/bootstrap_nodes.yml`<br/>
+Es geht weiter...
