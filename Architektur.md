@@ -18,3 +18,7 @@
 **Grafana**<br/>
 ![](https://github.com/verteilte-systeme-projekt/OurSky/raw/master/media/redesign-dashboard_home.png)<br/>
 (Bildquelle: https://grafana.com/static/img/grafana/redesign-dashboard_home.png)
+
+**Kibana**<br/>
+![](https://github.com/verteilte-systeme-projekt/OurSky/blob/master/media/illustrated-screenshot-hero-kibana.png)<br/>
+(Bildquelle: https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blta64f0cb4ab8c7c1c/5fa31cc94a4abb73ff79b0d5/illustrated-screenshot-hero-kibana.png)
