@@ -7,5 +7,4 @@
 3. Führe die install.sh Datei aus.<br/>
     `sudo ./install.sh`<br/>
 ![](https://github.com/verteilte-systeme-projekt/OurSky/blob/master/media/Schritt3.png)<br/>
-<br/>
 Als Nächstes: [Wie man OpenStack verwendet](https://github.com/verteilte-systeme-projekt/OurSky/wiki/Anwendung)
