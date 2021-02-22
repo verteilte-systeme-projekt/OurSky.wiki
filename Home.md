@@ -8,8 +8,8 @@ Als Untersystem für OpenStack wird **Docker** verwendet.
 
 OpenStack wird mit Monitoring (für die Server und OpenStack Container) ausgestattet:
 - **Prometheus**: bietet eine TimeSeries-Datenbank und eine starke Abfragesprache zur Überwachung verschiedener Komponenten von OpenStack 
-- **Grafana**: bietet Standard-Dashboards für die mit Prometheus erfassten Metriken sowie Funktionalitäten, um Alarme zu konfigurieren und zu versenden<br/>
-oder<br/>
+- **Grafana**: bietet Standard-Dashboards für die mit Prometheus erfassten Metriken sowie Funktionalitäten, um Alarme zu konfigurieren und zu versenden<br/><br/>
+oder<br/><br/>
 - **Elasticsearch**: bietet einen verteilten Datenspeicher zum Indizieren und Analysieren von Protokollen, die von den OpenStack-Helm-Diensten erzeugt werden
 - **Kibana**: bietet Visualisierungen für in Elasticsearch indizierte Protokolle
 
